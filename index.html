@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Image Generator Pro</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <header>
+        <h1>
+          <i class="fa-solid fa-wand-magic-sparkles"></i> AI Image Generator
+        </h1>
+
+        <button id="themeToggle">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </header>
+
+      <div class="card glass">
+        <input
+          type="text"
+          id="promptInput"
+          placeholder="Describe your dream image..."
+        />
+
+        <div class="controls">
+          <select id="quantity">
+            <option value="1">1 Image</option>
+            <option value="2">2 Images</option>
+            <option value="3">3 Images</option>
+            <option value="4">4 Images</option>
+          </select>
+
+          <button id="randomBtn">
+            <i class="fa-solid fa-shuffle"></i> Random
+          </button>
+
+          <button id="generateBtn">
+            <i class="fa-solid fa-bolt"></i> Generate
+          </button>
+        </div>
+      </div>
+
+      <div id="loader" class="loader hidden">
+        <div class="spinner"></div>
+        <p>Creating magic...</p>
+      </div>
+
+      <div class="history-header">
+        <h3>Generated Images</h3>
+        <button id="clearHistory">Clear History</button>
+      </div>
+
+      <div id="imageGallery" class="gallery"></div>
+    </div>
+
+    <script src="https://js.puter.com/v2/"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
